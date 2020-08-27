@@ -2,5 +2,5 @@
 
 ## Pages  
 1. [[Home]]
-2. [[Vision KU Poll Application]]
+2. [[Vision Statement]]
 3. [[Requirements]]
